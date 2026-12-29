@@ -1,0 +1,26 @@
+# Rust
+/target
+**/target
+
+# Build artifacts
+/build
+/dist
+/out
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets
+.env
+.env.*
+!.env.example
